@@ -9,3 +9,8 @@ test("add", () => {
 test("multiply", () => {
   assert.strictEqual(multiply(2, 3), 6);
 });
+
+test("subtract", () => {
+  const { subtract } = require("../src/calc");
+  assert.strictEqual(subtract(5, 3), 2);
+});
