@@ -1,0 +1,9 @@
+{
+  "name": "test-ruleset",
+  "version": "1.0.0",
+  "description": "Dummy project to demo a merge gate with GitHub rulesets",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
